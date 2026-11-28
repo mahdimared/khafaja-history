@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة تأريخ القبائل</title>
+<style>
+:root{
+ --bg:#0c1713;--panel:#14251d;--panel2:#1b3025;
+ --gold:#d5b46b;--text:#f5f1e6;--muted:#a6b4a8;
+ --line:#2b4034;--green:#315c42;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:255px;background:#101e17;border-left:1px solid var(--line);padding:25px 16px;flex-shrink:0}
+.brand{padding:10px 12px 25px;border-bottom:1px solid var(--line)}
+.brand h2{color:var(--gold);font-size:21px;margin:0 0 8px}
+.brand small{color:var(--muted)}
+.nav-title{font-size:11px;color:#839589;margin:25px 12px 10px}
+.nav button{width:100%;border:0;background:transparent;color:#c5d0c7;text-align:right;padding:13px 14px;border-radius:9px;margin:3px 0}
+.nav button:hover,.nav button.active{background:#233c2d;color:var(--gold)}
+.nav button span{display:inline-block;width:29px}
+.side-bottom{margin-top:35px;padding:15px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:12px;line-height:2}
+.main{flex:1;min-width:0}
+.topbar{height:75px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;background:#101d16}
+.topbar h3{font-size:16px;margin:0}
+.top-actions{display:flex;align-items:center;gap:10px}
+.avatar{width:38px;height:38px;border-radius:50%;background:#725c32;color:#fff;display:grid;place-items:center}
+.menu-btn{display:none;background:transparent;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:8px}
+.content{max-width:1200px;padding:30px;margin:auto}
+.welcome{display:flex;justify-content:space-between;align-items:center;gap:15px;background:linear-gradient(110deg,#1c3828,#243e2c 60%,#514329);border:1px solid #53613c;border-radius:16px;padding:26px;margin-bottom:24px}
+.welcome h1{font-size:23px;margin:0 0 10px}
+.welcome p{color:#d2d9ce;margin:0;font-size:13px;line-height:1.8}
+.welcome-mark{font-size:48px;color:var(--gold)}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:28px 0 15px}
+.section-head h2{font-size:17px;margin:0}
+.muted{color:var(--muted);font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:19px}
+.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:12px}
+.stat-icon{font-size:22px;color:var(--gold)}
+.stat-num{font-size:29px;color:var(--gold);font-weight:bold;margin:14px 0 5px}
+.stat-note{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.action-card{transition:.2s}
+.action-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.action-icon{font-size:27px;margin-bottom:13px}
+.action-card h3{font-size:15px;margin:0 0 8px}
+.action-card p{font-size:12px;color:var(--muted);line-height:1.8;min-height:42px}
+.btn{display:inline-block;background:var(--gold);color:#17231b;border:0;padding:10px 15px;border-radius:8px;text-decoration:none;font-size:12px;font-weight:bold}
+.btn-outline{background:transparent;color:var(--gold);border:1px solid #79663d}
+.activity{margin-top:24px}
+.activity-row{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:13px}
+.activity-row:last-child{border:0}
+.activity-row span:last-child{color:var(--muted);font-size:11px}
+.page{display:none}
+.page.show{display:block}
+.form-card{max-width:720px;margin-top:20px}
+label{display:block;color:var(--muted);font-size:12px;margin:15px 0 7px}
+input,textarea,select{width:100%;background:#0d1a13;border:1px solid var(--line);border-radius:8px;color:white;padding:12px;outline:none}
+textarea{min-height:130px;resize:vertical}
+.form-actions{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.notice{background:#253a2c;border:1px solid #526d4d;color:#d6e3d5;padding:13px;border-radius:9px;font-size:12px;line-height:1.8;margin-top:16px}
+.list-item{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-size:13px}
+.empty{color:var(--muted);padding:20px 0;font-size:13px}
+footer{text-align:center;color:#718176;font-size:11px;padding:30px}
+@media(max-width:850px){
+ .sidebar{position:fixed;right:-270px;top:0;bottom:0;z-index:5;transition:.25s}
+ .sidebar.open{right:0}
+ .menu-btn{display:block}
+ .topbar{padding:0 15px}
+ .content{padding:17px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+ .welcome{padding:19px}
+ .welcome h1{font-size:19px}
+ .welcome-mark{font-size:35px}
+ .grid{grid-template-columns:1fr}
+ .topbar h3{font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+ <div class="brand">
+  <h2>تأريخ القبائل</h2>
+  <small>مركز الإدارة والتوثيق التاريخي</small>
+ </div>
+ <div class="nav-title">القائمة الرئيسية</div>
+ <div class="nav">
+  <button class="active" onclick="showPage('home',this)"><span>⌂</span> الرئيسية</button>
+  <button onclick="showPage('articles',this)"><span>▤</span> المقالات</button>
+  <button onclick="showPage('archive',this)"><span>▧</span> الأرشيف</button>
+  <button onclick="showPage('branches',this)"><span>♧</span> فروع القبيلة</button>
+  <button onclick="location.href='genealogy.html'"><span>🌳</span> شجرة النسب</button>
+ </div>
+ <div class="nav-title">إدارة الموقع</div>
+ <div class="nav">
+  <button onclick="window.open('https://app.pagescms.org/','_blank')"><span>⚙</span> نظام إدارة المحتوى</button>
+  <button onclick="window.open('https://github.com/mahdimared/khafaja-history','_blank')"><span>⌘</span> مستودع GitHub</button>
+  <button onclick="window.open('index.html','_blank')"><span>🌐</span> عرض الموقع</button>
+ </div>
+ <div class="side-bottom">موسوعة تأريخ القبائل<br>مشروع توثيقي لحفظ التاريخ والتراث</div>
+</aside>
+
+<div class="main">
+ <div class="topbar">
+  <div class="top-actions">
+   <button class="menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+   <h3>لوحة التحكم</h3>
+  </div>
+  <div class="top-actions"><span class="muted">مدير الموقع</span><div class="avatar">م</div></div>
+ </div>
+
+ <main class="content">
+  <section id="home" class="page show">
+   <div class="welcome">
+    <div>
+     <h1>مرحباً بك في مركز الإدارة</h1>
+     <p>إدارة وتوثيق تاريخ قبيلة خفاجة ال اعلوي وتراثها من مكان واحد.</p>
+    </div>
+    <div class="welcome-mark">✦</div>
+   </div>
+
+   <div class="section-head"><h2>نظرة عامة</h2><span class="muted">إحصائيات هذه الواجهة</span></div>
+   <div class="stats">
+    <div class="card"><div class="stat-top">المقالات <span class="stat-icon">▤</span></div><div class="stat-num" id="articleCount">0</div><div class="stat-note">مسودات محفوظة في هذا المتصفح</div></div>
+    <div class="card"><div class="stat-top">الوثائق <span class="stat-icon">▧</span></div><div class="stat-num" id="archiveCount">0</div><div class="stat-note">سجلات الأرشيف المحلية</div></div>
+    <div class="card"><div class="stat-top">الفروع <span class="stat-icon">♧</span></div><div class="stat-num" id="branchCount">0</div><div class="stat-note">سجلات الفروع المحلية</div></div>
+    <div class="card"><div class="stat-top">صفحات الموقع <span class="stat-icon">⌂</span></div><div class="stat-num">2</div><div class="stat-note">الرئيسية وشجرة النسب</div></div>
+   </div>
+
+   <div class="section-head"><h2>أدوات الإدارة</h2><span class="muted">اختر القسم المطلوب</span></div>
+   <div class="grid">
+    <div class="card action-card"><div class="action-icon">📝</div><h3>المقالات التاريخية</h3><p>إضافة مسودة مقال أو فتح نظام إدارة المحتوى.</p><button class="btn" onclick="showPage('articles')">إدارة المقالات</button></div>
+    <div class="card action-card"><div class="action-icon">🏺</div><h3>أرشيف الوثائق</h3><p>تسجيل بيانات الوثائق والصور التاريخية.</p><button class="btn" onclick="showPage('archive')">فتح الأرشيف</button></div>
+    <div class="card action-card"><div class="action-icon">🌳</div><h3>شجرة النسب</h3><p>الانتقال إلى صفحة شجرة نسب القبيلة.</p><a class="btn" href="genealogy.html">عرض الشجرة</a></div>
+   </div>
+
+   <div class="card activity">
+    <h3>آخر السجلات المحلية</h3>
+    <div id="recent"><div class="empty">لا توجد سجلات بعد.</div></div>
+   </div>
+  </section>
+
+  <section id="articles" class="page">
+   <div class="section-head"><h2>إدارة المقالات</h2></div>
+   <div class="card form-card">
+    <h3>إضافة مسودة مقال</h3>
+    <label>عنوان المقال</label><input id="articleTitle" placeholder="اكتب عنوان المقال">
+    <label>التصنيف</label><select id="articleCategory"><option>تاريخ القبيلة</option><option>الشخصيات</option><option>الأحداث التاريخية</option><option>التراث</option></select>
+    <label>محتوى المقال</label><textarea id="articleBody" placeholder="اكتب محتوى المقال ومصادره..."></textarea>
+    <div class="form-actions"><button class="btn" onclick="saveRecord('articles')">حفظ المسودة</button><a class="btn btn-outline" href="https://app.pagescms.org/">فتح Pages CMS</a></div>
+    <div class="notice">المسودة تحفظ في المتصفح الحالي فقط. لن تظهر للزوار حتى تنشرها من نظام إدارة المحتوى.</div>
+    <div id="articleList"></div>
+   </div>
+  </section>
+
+  <section id="archive" class="page">
+   <div class="section-head"><h2>أرشيف الصور والوثائق</h2></div>
+   <div class="card form-card">
+    <h3>إضافة سجل وثيقة</h3>
+    <label>اسم الوثيقة أو الصورة</label><input id="archiveTitle" placeholder="عنوان الوثيقة">
+    <label>تاريخ الوثيقة</label><input id="archiveDate" type="date">
+    <label>الوصف والمصدر</label><textarea id="archiveBody" placeholder="اكتب وصف الوثيقة ومصدرها"></textarea>
+    <div class="form-actions"><button class="btn" onclick="saveRecord('archive')">حفظ السجل</button><a class="btn btn-outline" href="https://app.pagescms.org/">إدارة الملفات</a></div>
+    <div class="notice">هذا النموذج يسجل بيانات الوثيقة محلياً فقط، ولا يرفع ملف الصورة إلى الموقع.</div>
+    <div id="archiveList"></div>
+   </div>
+  </section>
+
+  <section id="branches" class="page">
+   <div class="section-head"><h2> عشائر قبيلة خفاجة ال اعلوي </h2></div>
+   <div class="card form-card">
+    <h3>إضافة سجل فرع</h3>
+    <label>اسم الفرع</label><input id="branchTitle" placeholder="اسم الفرع">
+    <label>التعريف والمصدر</label><textarea id="branchBody" placeholder="اكتب التعريف والمصدر التاريخي"></textarea>
+    <div class="form-actions"><button class="btn" onclick="saveRecord('branches')">حفظ الفرع</button><a class="btn btn-outline" href="genealogy.html">شجرة النسب</a></div>
+    <div class="notice">يرجى اعتماد المصادر الموثوقة وعدم إضافة أنساب غير متحقق منها.</div>
+    <div id="branchList"></div>
+   </div>
+  </section>
+ </main>
+ <footer>تأريخ القبائل © 1891 — موسوعة تاريخية وتوثيقية</footer>
+</div>
+</div>
+
+<script>
+const labels={articles:"مقال",archive:"وثيقة",branches:"فرع"};
+function getData(type){try{return JSON.parse(localStorage.getItem("khafaja_"+type)||"[]")}catch(e){return []}}
+function setData(type,data){localStorage.setItem("khafaja_"+type,JSON.stringify(data))}
+function showPage(id,button){
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("show"));
+ document.getElementById(id).classList.add("show");
+ document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));
+ if(button)button.classList.add("active");
+ document.getElementById("sidebar").classList.remove("open");
+ render();
+}
+function saveRecord(type){
+ const title=document.getElementById(type==="articles"?"articleTitle":type==="archive"?"archiveTitle":"branchTitle").value.trim();
+ const body=document.getElementById(type==="articles"?"articleBody":type==="archive"?"archiveBody":"branchBody").value.trim();
+ if(!title){alert("يرجى كتابة العنوان أولاً");return}
+ const data=getData(type);
+ data.unshift({title,body,date:new Date().toLocaleDateString("ar"),extra:type==="articles"?document.getElementById("articleCategory").value:type==="archive"?document.getElementById("archiveDate").value:""});
+ setData(type,data);
+ document.getElementById(type==="articles"?"articleTitle":type==="archive"?"archiveTitle":"branchTitle").value="";
+ document.getElementById(type==="articles"?"articleBody":type==="archive"?"archiveBody":"branchBody").value="";
+ render();
+ alert("تم حفظ السجل على هذا المتصفح");
+}
+function renderList(type){
+ const el=document.getElementById(type==="articles"?"articleList":type==="archive"?"archiveList":"branchList");
+ if(!el)return;
+ const data=getData(type);
+ el.innerHTML="<h3>السجلات المحفوظة ("+data.length+")</h3>";
+ if(!data.length){el.innerHTML+='<div class="empty">لا توجد سجلات حتى الآن.</div>';return}
+ data.forEach((item,i)=>{
+  const row=document.createElement("div");row.className="list-item";
+  const title=document.createElement("span");title.textContent=item.title;
+  const del=document.createElement("button");del.className="btn btn-outline";del.textContent="حذف";
+  del.onclick=()=>{if(confirm("هل تريد حذف هذا السجل؟")){const d=getData(type);d.splice(i,1);setData(type,d);render()}};
+  row.append(title,del);el.appendChild(row);
+ });
+}
+function render(){
+ const a=getData("articles"),d=getData("archive"),b=getData("branches");
+ document.getElementById("articleCount").textContent=a.length;
+ document.getElementById("archiveCount").textContent=d.length;
+ document.getElementById("branchCount").textContent=b.length;
+ ["articles","archive","branches"].forEach(renderList);
+ const all=[...a.map(x=>({...x,kind:"مقال"})),...d.map(x=>({...x,kind:"وثيقة"})),...b.map(x=>({...x,kind:"فرع"}))].slice(0,5);
+ const recent=document.getElementById("recent");recent.innerHTML="";
+ if(!all.length){recent.innerHTML='<div class="empty">لا توجد سجلات بعد.</div>';return}
+ all.forEach(x=>{
+  const row=document.createElement("div");row.className="activity-row";
+  const name=document.createElement("span");name.textContent=x.kind+" — "+x.title;
+  const date=document.createElement("span");date.textContent=x.date;
+  row.append(name,date);recent.appendChild(row);
+ });
+}
+render();
+</script>
+</body>
+</html>
