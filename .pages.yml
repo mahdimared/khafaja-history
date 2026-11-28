@@ -1,8 +1,7 @@
-
 media:
   - name: images
-    label: الصور
-    input: public/images
+    label: أرشيف الصور والوثائق
+    input: images
     output: /images
 
 content:
@@ -22,5 +21,35 @@ content:
         type: image
       - name: body
         label: محتوى المقال
+        type: rich-text
+
+  - name: branches
+    label: فروع قبيلة خفاجة
+    path: content/branches
+    type: collection
+    fields:
+      - name: title
+        label: اسم الفرع
+        type: string
+      - name: description
+        label: التعريف بالفرع
+        type: rich-text
+
+  - name: archive
+    label: أرشيف الصور والوثائق
+    path: content/archive
+    type: collection
+    fields:
+      - name: title
+        label: عنوان الوثيقة
+        type: string
+      - name: date
+        label: تاريخ الوثيقة
+        type: date
+      - name: image
+        label: الصورة أو الوثيقة
+        type: image
+      - name: description
+        label: وصف الوثيقة
         type: rich-text
         
