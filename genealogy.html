@@ -3,131 +3,85 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شجرة نسب قبيلة خفاجة ال اعلوي </title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شجرة نسب خفاجة آل اعلوي</title>
 <style>
 body {
-  font-family: Tahoma, Arial, sans-serif;
-  background: #f4f1e8;
-  color: #26352b;
-  text-align: center;
   margin: 0;
-  padding: 20px;
+  padding: 15px;
+  background: #f4f1e5;
+  font-family: Tahoma, Arial, sans-serif;
+  text-align: center;
+  color: #23452c;
 }
-header {
-  background: #173d2b;
-  color: white;
-  padding: 25px 10px;
-  border-radius: 12px;
+h1 { color: #174d32; }
+p { color: #80652d; }
+svg { width: 100%; height: auto; max-width: 850px; }
+.trunk {
+  fill: none;
+  stroke: #80502b;
+  stroke-width: 25;
+  stroke-linecap: round;
 }
-h1 { margin: 0 0 10px; }
-.note { color: #a33; font-size: 14px; }
-.tree {
-  margin: 25px auto;
-  max-width: 600px;
+.branch {
+  fill: none;
+  stroke: #80502b;
+  stroke-width: 10;
+  stroke-linecap: round;
 }
-details {
-  margin: 12px auto;
-  padding: 12px;
-  border: 1px solid #b8a77a;
-  border-radius: 10px;
-  background: white;
-}
-summary {
-  cursor: pointer;
+.leaf { fill: #39834a; }
+.name {
+  fill: #174d32;
+  font-size: 23px;
   font-weight: bold;
-  color: #173d2b;
-  padding: 8px;
-}
-.child {
-  margin: 12px 15px 0;
-  padding: 12px;
-  background: #f0ead8;
-  border-radius: 8px;
-}
-a {
-  color: white;
-  text-decoration: none;
-}
-.back {
-  display: inline-block;
-  margin: 20px;
-  padding: 12px 22px;
-  background: #173d2b;
-  border-radius: 8px;
+  text-anchor: middle;
 }
 </style>
 </head>
 <body>
 
-<header>
-<h1>شجرة نسب قبيلة خفاجة ال اعلوي </h1>
-<p>موسوعة تاريخية وتوثيقية</p>
-</header>
+<h1>شجرة نسب قبيلة خفاجة آل اعلوي</h1>
+<p>سلسلة أجداد الشيخ حسام ستار جبار ال علي ال اشجان</p>
 
-<p class="note">
-تنبيه: الأسماء التالية نموذج توضيحي مؤقت وليست نسباً موثقاً.
-</p>
+<svg viewBox="0 0 850 1050" xmlns="http://www.w3.org/2000/svg">
 
-<div class="tree">
-<details open>
-<summary>الجد الأعلى</summary>
+<!-- جذع الشجرة -->
+<path class="trunk"
+d="M425 970 C390 800 465 700 425 550
+C390 400 455 270 425 100"/>
 
-<div class="child">
-<details>
-<summary>الفرع الأول</summary>
-<div class="child">الأفخاذ والفروع (تضاف بعد التوثيق)</div>
-</details>
+<!-- الأغصان -->
+<path class="branch" d="M425 150 Q320 100 220 95"/>
+<path class="branch" d="M425 300 Q540 240 650 245"/>
+<path class="branch" d="M425 450 Q310 400 190 410"/>
+<path class="branch" d="M425 600 Q550 550 670 570"/>
+<path class="branch" d="M425 750 Q310 700 180 730"/>
+<path class="branch" d="M425 900 Q550 850 680 880"/>
 
-<details>
-<summary>الفرع الثاني</summary>
-<div class="child">الأفخاذ والفروع (تضاف بعد التوثيق)</div>
-</details>
+<!-- الأوراق -->
+<g class="leaf">
+<ellipse cx="210" cy="75" rx="22" ry="10" transform="rotate(-25 210 75)"/>
+<ellipse cx="650" cy="220" rx="22" ry="10" transform="rotate(25 650 220)"/>
+<ellipse cx="185" cy="380" rx="22" ry="10" transform="rotate(-25 185 380)"/>
+<ellipse cx="675" cy="540" rx="22" ry="10" transform="rotate(25 675 540)"/>
+<ellipse cx="175" cy="700" rx="22" ry="10" transform="rotate(-25 175 700)"/>
+<ellipse cx="680" cy="850" rx="22" ry="10" transform="rotate(25 680 850)"/>
+</g>
 
-<details>
-<summary>الفرع الثالث</summary>
-<div class="child">الأفخاذ والفروع (تضاف بعد التوثيق)</div>
-</details>
-</div>
-</details>
-  <details open>
-<summary>شجرة أجداد الشيخ حسام ستار جبار ال علي ال اشجان</summary>
+<!-- الأسماء -->
+<g class="name">
+<text x="220" y="55">محمد ال شجان</text>
+<text x="650" y="195">فرهود محمد ال اشجان</text>
+<text x="190" y="350">علي فرهود محمد ال اشجان</text>
+<text x="670" y="510">جبار علي فرهود ال اشجان</text>
+<text x="180" y="670">ستار جبار علي ال اشجان</text>
+<text x="680" y="820">الشيخ حسام ستار جبار</text>
+<text x="680" y="850">ال علي ال اشجان</text>
+</g>
 
-<div class="child">
-<details>
-<summary>الشيخ حسام ستار جبار ال علي ال اشجان</summary>
+</svg>
 
-<div class="child">
-<details>
-<summary>والده: ستار جبار علي ال اشجان</summary>
-<div class="child">
-<details>
-<summary>جده: جبار علي فرهود ال اشجان</summary>
-<div class="child">
-<details>
-<summary>علي فرهود محمد ال اشجان</summary>
-<div class="child">
-<details>
-<summary>فرهود محمد ال اشجان</summary>
-<div class="child">
-<details>
-<summary>محمد ال شجان</summary>
-</details>
-</div>
-</details>
-</div>
-</details>
-</div>
-</details>
-</div>
-</details>
-</div>
-</details>
-</div>
-  </details>
-</div>
-
-<a class="back" href="index.html">العودة إلى الصفحة الرئيسية</a>
+<p>تأريخ القبائل — ذاكرة الأجداد للأجيال القادمة</p>
 
 </body>
 </html>
