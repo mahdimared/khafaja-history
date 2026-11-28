@@ -1,0 +1,26 @@
+
+media:
+  - name: images
+    label: الصور
+    input: public/images
+    output: /images
+
+content:
+  - name: articles
+    label: المقالات التاريخية
+    path: content/articles
+    type: collection
+    fields:
+      - name: title
+        label: عنوان المقال
+        type: string
+      - name: date
+        label: تاريخ النشر
+        type: date
+      - name: image
+        label: صورة المقال
+        type: image
+      - name: body
+        label: محتوى المقال
+        type: rich-text
+        
