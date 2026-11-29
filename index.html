@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -8,11 +7,12 @@
 <meta name="description" content="موسوعة عربية لتوثيق تاريخ القبائل والأنساب والشخصيات والوثائق التاريخية">
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:#101725;color:#f4ead7;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
 header{padding:22px 16px;text-align:center;background:linear-gradient(135deg,#101725,#202b40);border-bottom:2px solid #c7a45b}
 .logo{font-size:35px;color:#e4c477;font-weight:bold}
 .subtitle{color:#d0c4ad}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;padding:15px;background:#172235}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;padding:15px;background:#172235;position:sticky;top:0;z-index:5}
 nav a{color:#f0d58e;text-decoration:none;padding:7px 12px}
 nav a:hover{color:white}
 .hero{min-height:390px;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 20px;background:linear-gradient(#101725bb,#101725ee),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85') center/cover}
@@ -22,40 +22,41 @@ nav a:hover{color:white}
 .container{max-width:1050px;margin:auto;padding:25px 16px}
 .heading{text-align:center;color:#e4c477;font-size:27px;margin:35px 0 20px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:#1b2739;border:1px solid #79643d;border-radius:10px;padding:22px;transition:.2s}
-.card:hover{transform:translateY(-4px);border-color:#e4c477}
-.card h3{color:#e4c477;margin-top:0}
-.card p{color:#ddd1bd}
+.card,.section{background:#1b2739;border:1px solid #79643d;border-radius:10px;padding:22px;transition:.2s;margin:18px 0}
+.card:hover{transform:translateY(-3px);border-color:#e4c477}
+.card h3,.section h2{color:#e4c477;margin-top:0}
+.card p,.section p{color:#ddd1bd}
 .card a{color:#f0d58e;text-decoration:none}
-.banner{margin:30px 0;padding:30px;text-align:center;border:1px solid #c7a45b;background:linear-gradient(120deg,#202b40,#111927);border-radius:10px}
-.banner h2{color:#e4c477}
+.section h2{border-bottom:1px solid #665638;padding-bottom:10px;font-size:22px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px}
+.info div{background:#25334a;border-right:3px solid #c5a45c;padding:13px;border-radius:6px}
+.info strong{color:#e8c979}
+.tree{text-align:center;background:#111a29;padding:20px;border-radius:8px;border:1px solid #7e683c}
+.tree span{display:inline-block;border:1px solid #c5a45c;padding:8px 13px;margin:5px;border-radius:5px;color:#f1d58f}
+.tree small{display:block;color:#cbbd9f;margin:7px}
 footer{text-align:center;padding:28px;background:#0a101b;border-top:1px solid #9b8049;color:#d5c7ad}
-@media(max-width:600px){.logo{font-size:27px}.hero h1{font-size:27px}nav{gap:4px}nav a{font-size:13px;padding:6px}}
+@media(max-width:600px){.logo{font-size:27px}.hero h1{font-size:27px}nav{gap:4px}nav a{font-size:13px;padding:6px}.section,.card{padding:16px}}
 </style>
 </head>
 <body>
-
 <header>
 <div class="logo">تأريخ القبائل</div>
 <div class="subtitle">موسوعة التاريخ والأنساب والتراث العربي</div>
 </header>
-
 <nav>
-<a href="index.html">الرئيسية</a>
+<a href="#home">الرئيسية</a>
 <a href="#about">عن الموسوعة</a>
+<a href="#khafaja">خفاجة آل اعلوي</a>
 <a href="genealogy.html">شجرة الأنساب</a>
-<a href="khafaja-alalawi.html">قبيلة خفاجة آل اعلوي</a>
 <a href="#archive">الأرشيف</a>
 </nav>
-
-<section class="hero">
+<section class="hero" id="home">
 <div>
 <h1>ذاكرة القبائل... تاريخ لا يُنسى</h1>
 <p>منصة تاريخية تهتم بتوثيق أصول القبائل وأنسابها وسير أعلامها وحفظ تراثها للأجيال القادمة.</p>
-<a class="btn" href="genealogy.html">اكتشف شجرة الأنساب</a>
+<a class="btn" href="#khafaja">اقرأ عن خفاجة آل اعلوي</a>
 </div>
 </section>
-
 <main class="container">
 <h2 class="heading">بوابة التاريخ والتراث</h2>
 <div class="grid">
@@ -64,37 +65,83 @@ footer{text-align:center;padding:28px;background:#0a101b;border-top:1px solid #9
 <p>توثيق الروايات والمصادر والمعلومات التاريخية وحفظها في أرشيف منظم.</p>
 <a href="#archive">استكشف الأرشيف ←</a>
 </section>
-
 <section class="card">
 <h3>🌳 شجرة الأنساب</h3>
 <p>عرض الأنساب والفروع بصورة شجرية واضحة، قابلة للتطوير والإضافة.</p>
 <a href="genealogy.html">مشاهدة شجرة الأنساب ←</a>
 </section>
-
 <section class="card">
 <h3>🏛️ القبائل والفروع</h3>
-<p>مساحة للتعريف بالقبائل وفروعها ومناطقها وشخصياتها التاريخية.</p>
-<a href="khafaja-alalawi.html">قبيلة خفاجة آل اعلوي ←</a>
+<p>مساحة موسوعية للتعريف بالقبائل وفروعها ومناطقها وشخصياتها التاريخية.</p>
+<a href="#khafaja">الانتقال إلى خفاجة آل اعلوي ←</a>
 </section>
 </div>
 
-<section class="banner">
-<h2>قبيلة خفاجة آل اعلوي</h2>
-<p>مساحة مخصصة لتوثيق تاريخ القبيلة ورجالها وشيوخها وتراثها.</p>
-<a class="btn" href="khafaja-alalawi.html">الدخول إلى صفحة القبيلة</a>
+<section id="khafaja">
+<h2 class="heading">قبيلة خفاجة آل اعلوي</h2>
+<section class="section" id="intro">
+<h2>01 | التعريف بالقبيلة</h2>
+<p>يُخصص هذا القسم لتوثيق المعلومات التاريخية والنسبية المتعلقة بقبيلة خفاجة آل اعلوي، وتنظيم الروايات والمعلومات التي يقدمها أبناء القبيلة، مع العمل على دعمها بالمصادر والوثائق.</p>
+<div class="info">
+<div><strong>اسم القبيلة:</strong><br>خفاجة آل اعلوي</div>
+<div><strong>نوع التوثيق:</strong><br>تاريخ وأنساب وتراث</div>
+<div><strong>الموسوعة:</strong><br>تأريخ القبائل</div>
+</div>
+</section>
+<section class="section" id="lineage">
+<h2>02 | النسب وتسلسل الأجداد</h2>
+<p>يُخصص هذا القسم لتسجيل تسلسل الأجداد وفق المعلومات والروايات التي يقدمها أبناء القبيلة، على أن تتم مراجعتها وتوثيقها بالمصادر المتاحة.</p>
+<div class="tree">
+<span>محمد آل أشجان</span><small>↓</small>
+<span>فرهود محمد آل أشجان</span><small>↓</small>
+<span>علي فرهود محمد آل أشجان</span><small>↓</small>
+<span>جبار علي فرهود آل أشجان</span><small>↓</small>
+<span>ستار جبار علي آل أشجان</span>
+</div>
+<p>هذا التسلسل من المعلومات المقدمة للموسوعة، ويحتاج إلى استكمال ومراجعة توثيقية.</p>
+<a href="genealogy.html" style="color:#edcf85">عرض شجرة الأنساب ←</a>
+</section>
+<section class="section" id="sheikhs">
+<h2>03 | المشيخة والشخصيات</h2>
+<h3 style="color:#e8c979">شيخ القبيلة</h3>
+<p><strong>الشيخ حسام ستار جبار ال علي ال اشجان</strong></p>
+<p>يُذكر هذا الاسم وفق المعلومات المقدمة للموسوعة، دون إضافة تفاصيل أخرى غير موثقة.</p>
+</section>
+<section class="section" id="homeland">
+<h2>04 | المناطق والديار</h2>
+<h3 style="color:#e8c979">منطقة آل أشجان</h3>
+<p>تقع منطقة آل أشجان في قضاء الغراف بمحافظة ذي قار في العراق، وهي منطقة سكنية وفق المعلومات المقدمة للموسوعة.</p>
+<div class="info">
+<div><strong>المنطقة:</strong><br>آل أشجان</div>
+<div><strong>القضاء:</strong><br>الغراف</div>
+<div><strong>المحافظة:</strong><br>ذي قار</div>
+<div><strong>الدولة:</strong><br>العراق</div>
+</div>
+</section>
+<section class="section" id="sources">
+<h2>05 | الوثائق والمصادر التاريخية</h2>
+<p>يُخصص هذا القسم لإضافة الوثائق القديمة والمخطوطات والمشجرات والروايات التاريخية والصور التي تساعد في توثيق تاريخ القبيلة.</p>
+<p>حالة الأرشيف: قيد الإضافة والتوثيق.</p>
+</section>
+<section class="section" id="gallery">
+<h2>06 | الصور والتراث</h2>
+<p>مساحة مخصصة لإضافة الصور التاريخية وصور الوثائق والمناسبات التراثية بعد توفيرها والتحقق من معلوماتها.</p>
+</section>
+<section class="section">
+<h2>07 | الملاحظات والتحديثات</h2>
+<p>هذه المادة قابلة للتحديث والإضافة، ويُراعى التمييز بين المعلومات الموثقة والروايات الشفوية والمعلومات التي ما زالت قيد المراجعة.</p>
+</section>
 </section>
 
-<section class="card" id="archive">
-<h3>📚 الأرشيف التاريخي</h3>
-<p>هنا تُجمع الوثائق والصور والمخطوطات والروايات التاريخية الموثوقة.</p>
+<section class="section" id="archive">
+<h2>📚 الأرشيف التاريخي</h2>
+<p>هنا تُجمع الوثائق والصور والمخطوطات والروايات التاريخية، مع بيان مصدر كل مادة وحالة التحقق منها.</p>
 <p>سيتم تطوير هذا القسم لإضافة المواد التاريخية وتنظيمها.</p>
 </section>
 </main>
-
 <footer>
 <p>تأريخ القبائل</p>
 <p>موسوعة لحفظ التاريخ والأنساب والتراث العربي</p>
 </footer>
-
 </body>
 </html>
