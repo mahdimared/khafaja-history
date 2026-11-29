@@ -4,84 +4,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>شجرة نسب خفاجة آل اعلوي</title>
+<title>شجرة الأنساب | تأريخ القبائل</title>
 <style>
-body {
-  margin: 0;
-  padding: 15px;
-  background: #f4f1e5;
-  font-family: Tahoma, Arial, sans-serif;
-  text-align: center;
-  color: #23452c;
-}
-h1 { color: #174d32; }
-p { color: #80652d; }
-svg { width: 100%; height: auto; max-width: 850px; }
-.trunk {
-  fill: none;
-  stroke: #80502b;
-  stroke-width: 25;
-  stroke-linecap: round;
-}
-.branch {
-  fill: none;
-  stroke: #80502b;
-  stroke-width: 10;
-  stroke-linecap: round;
-}
-.leaf { fill: #39834a; }
-.name {
-  fill: #174d32;
-  font-size: 23px;
-  font-weight: bold;
-  text-anchor: middle;
-}
+*{box-sizing:border-box}
+body{margin:0;background:#101725;color:#f4ead7;font-family:Tahoma,Arial;line-height:1.8}
+header{text-align:center;padding:25px;background:#172235;border-bottom:2px solid #c5a45c}
+header h1{color:#e8c979;margin:0}
+header a{color:#e8c979;text-decoration:none}
+main{max-width:1000px;margin:auto;padding:20px 14px}
+.intro{text-align:center;padding:25px 10px}
+.intro h2{color:#e8c979}
+.tree{background:#172235;border:1px solid #76613a;border-radius:12px;padding:25px 12px;text-align:center;overflow-x:auto}
+.node{display:inline-block;background:linear-gradient(135deg,#303c50,#1c293c);border:1px solid #c5a45c;color:#f4d991;padding:12px 18px;border-radius:8px;min-width:190px;font-weight:bold}
+.level{display:flex;justify-content:center;align-items:center;gap:15px;flex-wrap:wrap;margin:12px 0}
+.connector{color:#d3b46b;font-size:25px;line-height:1}
+.note{background:#202d42;padding:17px;border-right:3px solid #c5a45c;border-radius:7px;margin-top:25px}
+button{background:#c5a45c;color:#172235;border:0;border-radius:6px;padding:11px 18px;font-weight:bold;font-size:15px;cursor:pointer;margin:8px}
+footer{text-align:center;padding:25px;background:#080e18;color:#cbbd9f;margin-top:30px}
+@media(max-width:600px){.node{min-width:150px;font-size:13px;padding:10px}.tree{padding:15px 5px}}
 </style>
 </head>
 <body>
 
-<h1>شجرة نسب قبيلة خفاجة آل اعلوي</h1>
-<p>سلسلة أجداد الشيخ حسام ستار جبار ال علي ال اشجان</p>
+<header>
+<h1>تأريخ القبائل</h1>
+<p>شجرة أجداد قبيلة خفاجة آل اعلوي</p>
+<a href="index.html">الرئيسية</a> |
+<a href="khafaja-alalawi.html">صفحة القبيلة</a>
+</header>
 
-<svg viewBox="0 0 850 1050" xmlns="http://www.w3.org/2000/svg">
+<main>
+<section class="intro">
+<h2>شجرة الأجداد</h2>
+<p>عرض تسلسل الأسماء وفق المعلومات المقدمة للموسوعة.</p>
+<button onclick="window.print()">طباعة الشجرة</button>
+</section>
 
-<!-- جذع الشجرة -->
-<path class="trunk"
-d="M425 970 C390 800 465 700 425 550
-C390 400 455 270 425 100"/>
+<section class="tree" aria-label="شجرة الأجداد">
+<div class="level">
+<div class="node">محمد آل أشجان</div>
+</div>
+<div class="connector">↓</div>
+<div class="level">
+<div class="node">فرهود محمد آل أشجان</div>
+</div>
+<div class="connector">↓</div>
+<div class="level">
+<div class="node">علي فرهود محمد آل أشجان</div>
+</div>
+<div class="connector">↓</div>
+<div class="level">
+<div class="node">جبار علي فرهود آل أشجان</div>
+</div>
+<div class="connector">↓</div>
+<div class="level">
+<div class="node">ستار جبار علي آل أشجان</div>
+</div>
+</section>
 
-<!-- الأغصان -->
-<path class="branch" d="M425 150 Q320 100 220 95"/>
-<path class="branch" d="M425 300 Q540 240 650 245"/>
-<path class="branch" d="M425 450 Q310 400 190 410"/>
-<path class="branch" d="M425 600 Q550 550 670 570"/>
-<path class="branch" d="M425 750 Q310 700 180 730"/>
-<path class="branch" d="M425 900 Q550 850 680 880"/>
+<section class="note">
+<strong style="color:#e8c979">ملاحظة توثيقية</strong>
+<p>هذا التسلسل مبني على المعلومات التي قُدمت للموسوعة، وهو قابل للاستكمال والمراجعة. لا يُعد بحد ذاته وثيقة نسب مستقلة.</p>
+</section>
+</main>
 
-<!-- الأوراق -->
-<g class="leaf">
-<ellipse cx="210" cy="75" rx="22" ry="10" transform="rotate(-25 210 75)"/>
-<ellipse cx="650" cy="220" rx="22" ry="10" transform="rotate(25 650 220)"/>
-<ellipse cx="185" cy="380" rx="22" ry="10" transform="rotate(-25 185 380)"/>
-<ellipse cx="675" cy="540" rx="22" ry="10" transform="rotate(25 675 540)"/>
-<ellipse cx="175" cy="700" rx="22" ry="10" transform="rotate(-25 175 700)"/>
-<ellipse cx="680" cy="850" rx="22" ry="10" transform="rotate(25 680 850)"/>
-</g>
-
-<!-- الأسماء -->
-<g class="name">
-<text x="220" y="55">محمد ال شجان</text>
-<text x="650" y="195">فرهود محمد ال اشجان</text>
-<text x="190" y="350">علي فرهود محمد ال اشجان</text>
-<text x="670" y="510">جبار علي فرهود ال اشجان</text>
-<text x="180" y="670">ستار جبار علي ال اشجان</text>
-<text x="680" y="820">الشيخ حسام ستار جبار</text>
-<text x="680" y="850">ال علي ال اشجان</text>
-</g>
-
-</svg>
-
-<p>تأريخ القبائل — ذاكرة الأجداد للأجيال القادمة</p>
+<footer>
+تأريخ القبائل – توثيق التاريخ والأنساب والتراث
+</footer>
 
 </body>
 </html>
