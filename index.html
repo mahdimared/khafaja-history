@@ -3,62 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تأريخ القبائل</title>
+<title>تأريخ القبائل | موسوعة التاريخ والأنساب</title>
+<meta name="description" content="موسوعة عربية لتوثيق تاريخ القبائل والأنساب والشخصيات والوثائق التاريخية">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial;background:#f5f2e9;color:#24352b;line-height:1.9}
-header{background:#153d2c;color:white;padding:35px 18px;text-align:center}
-header h1{font-size:30px;margin:0}
-header p{color:#e5d8b5}
-nav{background:#244c38;padding:13px;text-align:center}
-nav a{color:white;text-decoration:none;margin:8px;display:inline-block}
-.hero{padding:55px 20px;text-align:center;background:linear-gradient(140deg,#e9e1ca,#f8f6ef)}
-.hero h2{font-size:27px;color:#173d2b}
-.container{max-width:900px;margin:auto;padding:20px}
-.card{background:white;border:1px solid #e1dac8;border-radius:13px;padding:22px;margin:18px 0;box-shadow:0 3px 12px #0000000c}
-.card h3{color:#1b5137}
-.btn{display:inline-block;background:#1b5137;color:white;padding:11px 22px;border-radius:8px;text-decoration:none;margin-top:8px}
-footer{text-align:center;background:#153d2c;color:white;padding:20px;margin-top:35px}
+body{margin:0;background:#101725;color:#f4ead7;font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{padding:22px 16px;text-align:center;background:linear-gradient(135deg,#101725,#202b40);border-bottom:2px solid #c7a45b}
+.logo{font-size:35px;color:#e4c477;font-weight:bold}
+.subtitle{color:#d0c4ad}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;padding:15px;background:#172235}
+nav a{color:#f0d58e;text-decoration:none;padding:7px 12px}
+nav a:hover{color:white}
+.hero{min-height:390px;display:flex;align-items:center;justify-content:center;text-align:center;padding:50px 20px;background:linear-gradient(#101725bb,#101725ee),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=85') center/cover}
+.hero h1{font-size:36px;color:#f0d58e}
+.hero p{max-width:650px;margin:auto;color:#eee4d3}
+.btn{display:inline-block;margin-top:22px;padding:11px 24px;background:#c7a45b;color:#172033;text-decoration:none;border-radius:5px;font-weight:bold}
+.container{max-width:1050px;margin:auto;padding:25px 16px}
+.heading{text-align:center;color:#e4c477;font-size:27px;margin:35px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:#1b2739;border:1px solid #79643d;border-radius:10px;padding:22px;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#e4c477}
+.card h3{color:#e4c477;margin-top:0}
+.card p{color:#ddd1bd}
+.card a{color:#f0d58e;text-decoration:none}
+.banner{margin:30px 0;padding:30px;text-align:center;border:1px solid #c7a45b;background:linear-gradient(120deg,#202b40,#111927);border-radius:10px}
+.banner h2{color:#e4c477}
+footer{text-align:center;padding:28px;background:#0a101b;border-top:1px solid #9b8049;color:#d5c7ad}
+@media(max-width:600px){.logo{font-size:27px}.hero h1{font-size:27px}nav{gap:4px}nav a{font-size:13px;padding:6px}}
 </style>
 </head>
 <body>
+
 <header>
-<h1>تأريخ القبائل</h1>
-<p>موسوعة تاريخية للتعريف بقبيلة خفاجة ال اعلوي وتراثها</p>
+<div class="logo">تأريخ القبائل</div>
+<div class="subtitle">موسوعة التاريخ والأنساب والتراث العربي</div>
 </header>
+
 <nav>
 <a href="index.html">الرئيسية</a>
-<a href="genealogy.html">شجرة النسب</a>
 <a href="#about">عن الموسوعة</a>
+<a href="genealogy.html">شجرة الأنساب</a>
+<a href="khafaja-alalawi.html">قبيلة خفاجة آل اعلوي</a>
 <a href="#archive">الأرشيف</a>
 </nav>
+
 <section class="hero">
-<h2>قبيلة خفاجة ال اعلوي عبر التاريخ</h2>
-<p>مساحة لتوثيق التاريخ والروايات والوثائق والصور المتعلقة بقبيلة خفاجة ال اعلوي .</p>
-<a class="btn" href="genealogy.html">استكشف شجرة النسب</a>
+<div>
+<h1>ذاكرة القبائل... تاريخ لا يُنسى</h1>
+<p>منصة تاريخية تهتم بتوثيق أصول القبائل وأنسابها وسير أعلامها وحفظ تراثها للأجيال القادمة.</p>
+<a class="btn" href="genealogy.html">اكتشف شجرة الأنساب</a>
+</div>
 </section>
+
 <main class="container">
+<h2 class="heading">بوابة التاريخ والتراث</h2>
+<div class="grid">
 <section class="card" id="about">
-<h3>عن الموسوعة</h3>
-<p>موقع تأريخ القبائل مشروع توثيقي يهتم بجمع المعلومات التاريخية والروايات والمصادر المتعلقة بقبيلة خفاجة ال اعلوي، وحفظها للأجيال القادمة.</p>
+<h3>📜 التاريخ والوثائق</h3>
+<p>توثيق الروايات والمصادر والمعلومات التاريخية وحفظها في أرشيف منظم.</p>
+<a href="#archive">استكشف الأرشيف ←</a>
 </section>
+
 <section class="card">
-<h3>شجرة نسب قبيلة خفاجة</h3>
-<p>صفحة مخصصة لعرض الشجرة والفروع والبطون بعد التحقق من المعلومات والمصادر.</p>
-<a class="btn" href="genealogy.html">الدخول إلى شجرة النسب</a>
+<h3>🌳 شجرة الأنساب</h3>
+<p>عرض الأنساب والفروع بصورة شجرية واضحة، قابلة للتطوير والإضافة.</p>
+<a href="genealogy.html">مشاهدة شجرة الأنساب ←</a>
 </section>
+
 <section class="card">
-<h3>فروع القبيلة</h3>
-<p>سيتم إضافة معلومات الفروع والتعريف بها بعد جمع المصادر والتحقق منها.</p>
+<h3>🏛️ القبائل والفروع</h3>
+<p>مساحة للتعريف بالقبائل وفروعها ومناطقها وشخصياتها التاريخية.</p>
+<a href="khafaja-alalawi.html">قبيلة خفاجة آل اعلوي ←</a>
 </section>
+</div>
+
+<section class="banner">
+<h2>قبيلة خفاجة آل اعلوي</h2>
+<p>مساحة مخصصة لتوثيق تاريخ القبيلة ورجالها وشيوخها وتراثها.</p>
+<a class="btn" href="khafaja-alalawi.html">الدخول إلى صفحة القبيلة</a>
+</section>
+
 <section class="card" id="archive">
-<h3>أرشيف الصور والوثائق</h3>
-<p>مساحة مخصصة لحفظ الصور التاريخية والوثائق والمخطوطات المتعلقة بالقبيلة.</p>
+<h3>📚 الأرشيف التاريخي</h3>
+<p>هنا تُجمع الوثائق والصور والمخطوطات والروايات التاريخية الموثوقة.</p>
+<p>سيتم تطوير هذا القسم لإضافة المواد التاريخية وتنظيمها.</p>
 </section>
 </main>
+
 <footer>
 <p>تأريخ القبائل</p>
-<p>موسوعة للتوثيق والمعرفة</p>
+<p>موسوعة لحفظ التاريخ والأنساب والتراث العربي</p>
 </footer>
+
 </body>
 </html>
