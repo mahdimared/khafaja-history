@@ -90,6 +90,35 @@ footer strong{font-family:'Amiri',serif;font-size:23px;color:#f0d28d}
 footer p{font-size:11px;margin:3px}
 @media(max-width:760px){.brand{min-height:105px;gap:10px;padding:10px;justify-content:space-between}.brand-mark{width:66px;height:62px}.brand-side{display:none}.brand p{font-size:10px}.brand h1{font-size:clamp(30px,6vw,43px)}.topline{font-size:9px}.nav-inner{gap:1px;justify-content:flex-start}nav a{font-size:10px;padding:6px 8px}.hero{margin:8px 7px 0;min-height:clamp(135px,23vw,180px);background-position:center}.hero-copy{padding:17px 6%;max-width:90%}.hero h2{font-size:clamp(26px,5.5vw,38px)}.hero p{font-size:11px;margin-bottom:9px}.ornament{font-size:12px}.gold-btn{font-size:10px;padding:5px 12px}.container{padding:0 9px}.quick-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:11px 0 13px}.quick-card{min-height:clamp(112px,23vw,145px)}.quick-content{padding:7px 3px}.quick-content h3{font-size:clamp(11px,2.3vw,16px)}.quick-content p,.quick-content span{font-size:clamp(8px,1.5vw,10px)}.round-icon{width:27px;height:27px;font-size:14px}.paper-intro{grid-template-columns:1.15fr .85fr;margin:12px 0}.paper-photo{min-height:120px;grid-row:auto}.paper-copy{padding:9px 12px}.paper-copy h2{font-size:clamp(18px,3.8vw,26px)}.paper-copy p{font-size:10px;margin:4px 0}.content-grid{grid-template-columns:1fr}.section-title{margin:24px 0 12px}.section-title h2{font-size:24px}.archive-band{padding:12px}.archive-band h2{font-size:22px}footer{padding:8px 10px}}
 @media(max-width:420px){.brand-mark{width:52px}.brand h1{font-size:29px}.brand p{font-size:9px}.topline span:last-child{font-size:8px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{min-height:130px}.quick-content h3{font-size:15px}.quick-content p,.quick-content span{font-size:9px}.paper-intro{grid-template-columns:.9fr 1.1fr}.paper-photo{min-height:150px;grid-row:auto}}
+
+/* زخارف الهوية التاريخية وإبراز المخططات */
+:root{--line-gold:#b89551;--soft-gold:#ead39c}
+.masthead{background-blend-mode:normal}
+.brand{border-bottom:1px solid #c4a15b55}
+.brand-mark{filter:drop-shadow(0 2px 5px #0008)}
+nav{outline:1px solid #d7bb7b55;outline-offset:3px}
+.hero{box-shadow:inset 0 0 0 5px #07131d88,0 8px 22px #0005}
+.hero:after{content:"";position:absolute;inset:9px;border:1px solid #d6b56d88;border-radius:4px;pointer-events:none}
+.quick-card{box-shadow:inset 0 0 0 3px #07131d66,0 5px 14px #0004}
+.paper-intro{outline:1px solid #e5d2a6;outline-offset:-7px}
+.paper-photo{background-position:center center;background-size:contain;background-repeat:no-repeat;background-color:#102334}
+.section-title{position:relative;padding-bottom:13px}
+.section-title:after{content:"";display:block;width:min(260px,55%);height:1px;margin:11px auto 0;background:linear-gradient(90deg,transparent,#c7a45e 20%,#f0d28d 50%,#c7a45e 80%,transparent)}
+.panel{position:relative;overflow:hidden}
+.panel:before,.panel:after{content:"";position:absolute;width:28px;height:28px;pointer-events:none;opacity:.8}
+.panel:before{top:7px;right:7px;border-top:1px solid #d4b36b;border-right:1px solid #d4b36b}
+.panel:after{bottom:7px;left:7px;border-bottom:1px solid #d4b36b;border-left:1px solid #d4b36b}
+.panel h3{display:flex;align-items:center;gap:10px}
+.panel h3:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#a88b55)}
+.tree{padding:14px 10px;border:1px dashed #b89551;border-radius:8px;background:linear-gradient(135deg,#091a27aa,#20394a55)}
+.tree span{box-shadow:0 3px 8px #0004;position:relative}
+.data-strip div{border:1px solid #b8955144}
+.archive-band{position:relative}
+.archive-band:before,.archive-band:after{content:"✦　❖　✦";display:block;color:#e0c27d;letter-spacing:7px;font-size:12px}
+footer{position:relative}
+footer:before{content:"";display:block;max-width:220px;height:1px;margin:0 auto 9px;background:linear-gradient(90deg,transparent,#c7a45e,transparent)}
+@media(max-width:760px){.hero:after{inset:6px}.paper-intro{outline-offset:-5px}.panel{padding:18px 15px}.tree{gap:6px}.tree span{padding:7px 9px}}
+
 </style>
 </head>
 <body>
