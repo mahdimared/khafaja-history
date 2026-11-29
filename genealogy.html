@@ -39,6 +39,24 @@ header p{color:#f1eee7}
 button{background:#b38a3e;color:#17191c}
 footer{background:#292d32;color:#e8dfcf;border-top:2px solid #b38a3e}
 
+
+/* عرض تسلسل النسب على هيئة شجرة ذات جذع وأغصان */
+.tree{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#f3ead8,#f8f7f3 65%);padding:22px 12px 30px;border:1px solid #b38a3e}
+.tree-crown{display:flex;justify-content:center;align-items:center;gap:14px;color:#17191c;font-family:Tahoma,Arial;font-size:20px;margin:0 auto 18px;text-align:center}
+.tree-crown span{font-size:32px;color:#b38a3e}
+.tree-trunk{position:relative;max-width:760px;margin:auto;padding:4px 0}
+.tree-trunk:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:7px;transform:translateX(-50%);border-radius:8px;background:linear-gradient(90deg,#805d2a,#c59c52,#8e672f);box-shadow:0 0 0 2px #e7d4ae}
+.tree-row{position:relative;display:flex;align-items:center;min-height:51px;width:100%;margin:3px 0}
+.tree-node{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:10px;width:43%;min-height:40px;padding:7px 12px;border:1px solid #b38a3e;border-radius:9px;background:linear-gradient(135deg,#30343a,#17191c);color:#f0d69d;font-weight:700;box-shadow:0 3px 7px #0002}
+.tree-row.left .tree-node{margin-left:auto;margin-right:55%}
+.tree-row.right .tree-node{margin-right:auto;margin-left:55%}
+.twig{position:absolute;left:50%;width:5%;height:2px;background:#b38a3e}
+.tree-row.left .twig{transform:translateX(-100%)}
+.tree-row.right .twig{transform:translateX(0)}
+.index{width:24px;height:24px;display:inline-grid;place-items:center;flex-shrink:0;border-radius:50%;background:#b38a3e;color:#17191c;font-size:11px}
+.connector{display:none}
+@media(max-width:600px){.tree{padding:17px 5px}.tree-crown{font-size:16px;gap:7px}.tree-crown span{font-size:24px}.tree-trunk:before{width:5px}.tree-row{min-height:45px}.tree-node{width:44%;font-size:13px;padding:6px 5px;gap:5px}.tree-row.left .tree-node{margin-right:54%}.tree-row.right .tree-node{margin-left:54%}.twig{width:4%}}
+
 </style>
 </head>
 <body>
@@ -53,33 +71,34 @@ footer{background:#292d32;color:#e8dfcf;border-top:2px solid #b38a3e}
 <p>الأسماء مرتبة من الأعلى إلى الأسفل وفق القائمة التي زوّدنا بها صاحب الوثيقة، دون تغيير أو إضافة.</p>
 <button onclick="window.print()">طباعة الشجرة</button>
 </section>
-<section class="tree" aria-label="تسلسل الأسماء في جذع شجرة الأنساب">
-<div class="level"><div class="node"><span class="index">1</span>فرهود</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">2</span>محمد</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">3</span>صبح</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">4</span>اشجان</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">5</span>عاشور</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">6</span>سلطان</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">7</span>محمد</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">8</span>علي</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">9</span>مزعل</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">10</span>شاهر</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">11</span>عبيد</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">12</span>اعلوي</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">13</span>علي</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">14</span>سراج</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">15</span>محمد</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">16</span>سيف</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">17</span>برصم</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">18</span>سعيد</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">19</span>عامر</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">20</span>عمر</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">21</span>مالك</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">22</span>عامر</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">23</span>حسين</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">24</span>فلاح</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">25</span>عامر</div></div><div class="connector">↓</div>
-<div class="level"><div class="node"><span class="index">26</span>محمد</div></div>
+<section class="tree" aria-label="شجرة نسب قبيلة خفاجة أعلوي">
+<div class="tree-crown"><span>❧</span><strong>شجرة نسب قبيلة خفاجة أعلوي</strong><span>❧</span></div>
+<div class="tree-trunk"><div class="tree-row left"><div class="tree-node"><span class="index">1</span>فرهود</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">2</span>محمد</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">3</span>صبح</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">4</span>اشجان</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">5</span>عاشور</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">6</span>سلطان</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">7</span>محمد</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">8</span>علي</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">9</span>مزعل</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">10</span>شاهر</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">11</span>عبيد</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">12</span>اعلوي</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">13</span>علي</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">14</span>سراج</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">15</span>محمد</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">16</span>سيف</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">17</span>برصم</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">18</span>سعيد</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">19</span>عامر</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">20</span>عمر</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">21</span>مالك</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">22</span>عامر</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">23</span>حسين</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">24</span>فلاح</div><span class="twig"></span></div>
+<div class="tree-row left"><div class="tree-node"><span class="index">25</span>عامر</div><span class="twig"></span></div>
+<div class="tree-row right"><div class="tree-node"><span class="index">26</span>محمد</div><span class="twig"></span></div></div>
 </section>
 <section class="note">
 <strong style="color:#e8c979">ملاحظة توثيقية</strong>
