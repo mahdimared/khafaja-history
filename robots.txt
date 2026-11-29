@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahdimared.github.io/khafaja-history/sitemap.xml
