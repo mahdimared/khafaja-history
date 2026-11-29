@@ -12,28 +12,28 @@
 :root{--navy:#071521;--navy2:#10283a;--gold:#d6b56d;--gold2:#f2d99b;--cream:#f3e8d2;--ink:#19232b;--muted:#c9c0ae}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:#07131d;color:#f6eddd;font-family:'Cairo',Tahoma,sans-serif;line-height:1.8}
-a{color:inherit;text-decoration:none}.topline{height:32px;background:#050c12;border-bottom:1px solid #8e7545;color:#cdb77f;font-size:11px;display:flex;align-items:center;justify-content:space-between;padding:0 max(4%,calc((100% - 1180px)/2))}
-.masthead{background:linear-gradient(90deg,#06131edb,#142b3b88 48%,#07131edb),url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1800&q=85') center 48%/cover;border-bottom:1px solid #b99a5a;position:relative;overflow:hidden}
+a{color:inherit;text-decoration:none}.topline{height:27px;background:#050c12;border-bottom:1px solid #8e7545;color:#cdb77f;font-size:10px;display:flex;align-items:center;justify-content:space-between;padding:0 max(3%,calc((100% - 1180px)/2))}
+.masthead{background:linear-gradient(90deg,#06131ee8,#142b3b8a 48%,#07131edb),url('https://cdn.arabsstock.com/uploads/images/289590/camping-and-youth-desert-session-thumbnail-289590.webp') center 48%/cover;border-bottom:1px solid #b99a5a;position:relative;overflow:hidden}
 .masthead:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,#c4a15b20,transparent 60%);pointer-events:none}
-.brand{max-width:1180px;margin:auto;min-height:142px;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;z-index:1}
+.brand{max-width:1180px;margin:auto;min-height:126px;padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;z-index:1}
 .brand-mark{width:105px;height:92px;color:var(--gold);flex:none}
 .brand-copy{text-align:center}.brand h1{font-family:'Amiri',serif;font-size:clamp(35px,5vw,57px);line-height:1.15;margin:0;color:#f1d28d;text-shadow:0 3px 16px #000;letter-spacing:.5px}
 .brand p{margin:5px 0 0;color:#eee1c7;font-size:14px;letter-spacing:.5px}
 .brand-side{font-family:'Amiri',serif;color:#bca36c;font-size:12px;max-width:160px;text-align:center}
-nav{background:linear-gradient(#172c3a,#091925);border:1px solid #c8a75f;border-radius:30px;max-width:1180px;margin:-2px auto 0;position:sticky;top:0;z-index:20;box-shadow:0 6px 18px #0008}
-.nav-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:4px;padding:6px 10px}
-nav a{font-size:13px;font-weight:700;color:#e8d5a7;padding:8px 13px;border-radius:4px;transition:.2s}
+nav{background:linear-gradient(#172c3a,#091925);border:2px solid #c8a75f;border-radius:28px;max-width:1180px;margin:0 auto;position:sticky;top:0;z-index:20;box-shadow:0 6px 18px #0008}
+.nav-inner{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-around;flex-wrap:nowrap;gap:3px;padding:4px 8px;overflow-x:auto;scrollbar-width:none}.nav-inner::-webkit-scrollbar{display:none}
+nav a{font-size:12px;font-weight:700;color:#e8d5a7;padding:6px 11px;border-radius:4px;transition:.2s;white-space:nowrap}
 nav a:hover,nav a.active{background:linear-gradient(135deg,#e7cb89,#b38d47);color:#17212a}
 .nav-home{background:linear-gradient(135deg,#e7cb89,#b38d47);color:#18212a!important}
-.hero{max-width:1180px;margin:12px auto 0;min-height:285px;border:1px solid #b39254;border-radius:10px;overflow:hidden;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,#07131b 2%,#07131bba 43%,#07131b08 100%),url('https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=1800&q=85') center 52%/cover}
-.hero-copy{padding:35px 6%;max-width:650px;position:relative;z-index:1}
+.hero{max-width:1180px;margin:10px auto 0;min-height:clamp(145px,22vw,255px);border:1px solid #b39254;border-radius:8px;overflow:hidden;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,#07131b 2%,#07131b99 45%,#07131b00 100%),url('https://cdn.bookaway.com/media/files/608d7c4ea912c91dad924101.jpeg?quality=85&width=1800') center 54%/cover}
+.hero-copy{padding:20px 5%;max-width:650px;position:relative;z-index:1}
 .ornament{color:#d7b66d;font-size:18px;letter-spacing:5px}
 .hero h2{font-family:'Amiri',serif;font-size:clamp(32px,5vw,52px);line-height:1.3;margin:5px 0;color:#fff5df;text-shadow:0 3px 8px #000}
 .hero p{color:#f3e5c6;margin:5px 0 18px;font-size:15px}
 .gold-btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#f1d99e,#b18a43);color:#17212a;padding:8px 20px;border-radius:30px;font-size:13px;font-weight:900;border:1px solid #f8e6b8;box-shadow:0 4px 14px #0007}
 .container{max-width:1180px;margin:auto;padding:0 18px}
-.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px 0 24px}
-.quick-card{min-height:170px;border:1px solid #b18e50;border-radius:10px;overflow:hidden;position:relative;background:#142536;display:flex;align-items:end;isolation:isolate;transition:.25s}
+.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 17px}
+.quick-card{min-height:clamp(118px,17vw,168px);border:1px solid #b18e50;border-radius:9px;overflow:hidden;position:relative;background:#142536;display:flex;align-items:end;isolation:isolate;transition:.25s}
 .quick-card:hover{transform:translateY(-4px);border-color:#f2d99b}
 .quick-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#06111beF 0%,#06111b66 58%,#06111b00 100%);z-index:-1}
 .quick-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .4s}
@@ -43,12 +43,12 @@ nav a:hover,nav a.active{background:linear-gradient(135deg,#e7cb89,#b38d47);colo
 .quick-content h3{font-family:'Amiri',serif;font-size:19px;margin:0;color:#f5d993}
 .quick-content p{font-size:11px;color:#e8ddc8;margin:0 0 4px}
 .quick-content span{font-size:11px;color:#f4d48c}
-.paper-intro{margin:25px 0 30px;min-height:220px;border:1px solid #c5a66b;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;background:linear-gradient(110deg,#f2e2c3,#d5bd91);color:#2a261e;box-shadow:0 9px 24px #0005;position:relative}
-.paper-copy{padding:25px 32px;background:repeating-linear-gradient(0deg,#00000005 0px,#00000005 1px,transparent 1px,transparent 5px)}
+.paper-intro{margin:15px 0 18px;min-height:clamp(125px,19vw,190px);border:1px solid #c5a66b;border-radius:10px;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;background:linear-gradient(110deg,#f2e2c3,#d5bd91);color:#2a261e;box-shadow:0 9px 24px #0005;position:relative}
+.paper-copy{padding:14px 24px;background:repeating-linear-gradient(0deg,#00000005 0px,#00000005 1px,transparent 1px,transparent 5px)}
 .paper-copy h2{font-family:'Amiri',serif;font-size:30px;text-align:center;margin:0 0 7px;color:#342719}
 .paper-copy .divider{height:1px;background:#8f7445;max-width:180px;margin:0 auto 12px}
 .paper-copy p{font-size:14px;margin:8px 0;color:#40372a}
-.paper-photo{min-height:220px;background:linear-gradient(90deg,#e8d6b000 0%,#08131a18 100%),url('https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=900&q=85') center/cover}
+.paper-photo{min-height:125px;background:linear-gradient(90deg,#e8d6b000 0%,#08131a18 100%),url('https://institute.aljazeera.net/sites/default/files/2021/No%20Name.png') center 30%/cover}
 .section-title{text-align:center;margin:38px 0 20px}
 .section-title small{color:#c8a65e;letter-spacing:3px;font-size:11px}
 .section-title h2{font-family:'Amiri',serif;font-size:31px;color:#f0d28d;margin:0}
@@ -63,18 +63,18 @@ nav a:hover,nav a.active{background:linear-gradient(135deg,#e7cb89,#b38d47);colo
 .tree{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px;margin:15px 0}
 .tree span{background:#20394a;border:1px solid #c7a45e;color:#f2d99b;border-radius:5px;padding:8px 11px;font-size:12px}
 .tree i{color:#c7a45e;font-style:normal}
-.archive-band{margin:28px 0 0;background:linear-gradient(90deg,#081722dd,#08172288),url('https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=1500&q=85') center/cover;border-block:1px solid #a98a50;padding:28px;text-align:center}
+.archive-band{margin:16px 0 0;background:linear-gradient(90deg,#081722dd,#08172288),url('https://worldpodium.ru/sites/default/files/styles/original/public/camel-train-josh-owens1.jpg?itok=PvpeDN8c') center 48%/cover;border-block:1px solid #a98a50;padding:16px;text-align:center}
 .archive-band h2{font-family:'Amiri',serif;color:#f1d28d;font-size:29px;margin:0}
 .archive-band p{color:#eee1c8;font-size:13px;margin:4px}
-footer{background:#050e16;border-top:2px solid #a98a50;padding:24px 15px;text-align:center;color:#d5c39b}
+footer{background:#050e16;border-top:2px solid #a98a50;padding:10px 15px;text-align:center;color:#d5c39b}
 footer strong{font-family:'Amiri',serif;font-size:23px;color:#f0d28d}
 footer p{font-size:11px;margin:3px}
-@media(max-width:760px){.brand{min-height:105px;gap:10px;padding:12px;justify-content:center}.brand-mark{width:68px;height:65px}.brand-side{display:none}.brand p{font-size:11px}.topline{font-size:9px}.nav-inner{gap:1px}nav a{font-size:11px;padding:7px 8px}.hero{margin:12px 10px 0;min-height:240px;background-position:center}.hero-copy{padding:24px 7%;max-width:90%}.hero p{font-size:12px}.quick-grid{grid-template-columns:repeat(2,1fr);gap:9px;margin:13px 0 20px}.quick-card{min-height:150px}.quick-content h3{font-size:17px}.paper-intro{grid-template-columns:1fr}.paper-photo{min-height:150px;grid-row:1}.paper-copy{padding:18px}.content-grid{grid-template-columns:1fr}.section-title{margin:28px 0 15px}.section-title h2{font-size:27px}}
-@media(max-width:380px){.brand-mark{width:55px}.brand h1{font-size:31px}.nav-inner{justify-content:space-around}nav a{font-size:10px;padding:6px}.quick-card{min-height:140px}}
+@media(max-width:760px){.brand{min-height:105px;gap:10px;padding:10px;justify-content:space-between}.brand-mark{width:66px;height:62px}.brand-side{display:none}.brand p{font-size:10px}.brand h1{font-size:clamp(30px,6vw,43px)}.topline{font-size:9px}.nav-inner{gap:1px;justify-content:flex-start}nav a{font-size:10px;padding:6px 8px}.hero{margin:8px 7px 0;min-height:clamp(135px,23vw,180px);background-position:center}.hero-copy{padding:17px 6%;max-width:90%}.hero h2{font-size:clamp(26px,5.5vw,38px)}.hero p{font-size:11px;margin-bottom:9px}.ornament{font-size:12px}.gold-btn{font-size:10px;padding:5px 12px}.container{padding:0 9px}.quick-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:11px 0 13px}.quick-card{min-height:clamp(112px,23vw,145px)}.quick-content{padding:7px 3px}.quick-content h3{font-size:clamp(11px,2.3vw,16px)}.quick-content p,.quick-content span{font-size:clamp(8px,1.5vw,10px)}.round-icon{width:27px;height:27px;font-size:14px}.paper-intro{grid-template-columns:1.15fr .85fr;margin:12px 0}.paper-photo{min-height:120px;grid-row:auto}.paper-copy{padding:9px 12px}.paper-copy h2{font-size:clamp(18px,3.8vw,26px)}.paper-copy p{font-size:10px;margin:4px 0}.content-grid{grid-template-columns:1fr}.section-title{margin:24px 0 12px}.section-title h2{font-size:24px}.archive-band{padding:12px}.archive-band h2{font-size:22px}footer{padding:8px 10px}}
+@media(max-width:420px){.brand-mark{width:52px}.brand h1{font-size:29px}.brand p{font-size:9px}.topline span:last-child{font-size:8px}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-card{min-height:130px}.quick-content h3{font-size:15px}.quick-content p,.quick-content span{font-size:9px}.paper-intro{grid-template-columns:1fr}.paper-photo{min-height:105px;grid-row:1}}
 </style>
 </head>
 <body>
-<div class="topline"><span>✦ ذاكرة الأجداد للأجيال القادمة ✦</span><span>الرئيسية　 |　 عن الموقع　 |　 تواصل معنا</span></div>
+<div class="topline"><span>✦ ذاكرة الأجداد للأجيال القادمة ✦</span><span>اتصل بنا　 |　 حول الموقع　 |　 ◉　➤　f</span></div>
 <header class="masthead">
 <div class="brand">
 <div class="brand-side">الماضي جذورنا<br>والتاريخ هويتنا</div>
@@ -96,12 +96,15 @@ footer p{font-size:11px;margin:3px}
 <main class="container">
 <div class="quick-grid">
 <a class="quick-card" href="#archive"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=80" alt="كتب ومخطوطات"><div class="quick-content"><div class="round-icon">▤</div><h3>الأرشيف والوثائق</h3><p>مصادر ووثائق تاريخية نادرة</p><span>استعرض المزيد ←</span></div></a>
-<a class="quick-card" href="#lineage"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="السماء والنجوم"><div class="quick-content"><div class="round-icon">♧</div><h3>شجرة الأجداد</h3><p>سلسلة النسب والفروع العائلية</p><span>عرض الشجرة ←</span></div></a>
-<a class="quick-card" href="#khafaja"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=80" alt="مشهد جبلي"><div class="quick-content"><div class="round-icon">♜</div><h3>تاريخ القبائل</h3><p>معلومات تاريخية موثقة</p><span>قراءة المزيد ←</span></div></a>
-<a class="quick-card" href="#sheikhs"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=700&q=80" alt="صحراء وخيمة"><div class="quick-content"><div class="round-icon">♧</div><h3>المشيخة والوجاهة</h3><p>أبرز الشخصيات والرموز</p><span>مشاهدة القائمة ←</span></div></a>
+<a class="quick-card" href="#lineage"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=80" alt="شجرة وأغصان"><div class="quick-content"><div class="round-icon">♧</div><h3>شجرة الأجداد</h3><p>سلسلة النسب والفروع العائلية</p><span>عرض الشجرة ←</span></div></a>
+<a class="quick-card" href="#khafaja"><img src="https://d38vrblg2ltm93.cloudfront.net/admin/image/2023-01-30_15-40-19-149.jpeg" alt="قافلة جمال في الصحراء"><div class="quick-content"><div class="round-icon">♜</div><h3>تاريخ القبائل</h3><p>معلومات تاريخية موثقة</p><span>قراءة المزيد ←</span></div></a>
+<a class="quick-card" href="#sheikhs"><img src="https://cdn.arabsstock.com/uploads/images/289590/camping-and-youth-desert-session-thumbnail-289590.webp" alt="خيمة بدوية"><div class="quick-content"><div class="round-icon">♧</div><h3>المشيخة والوجاهة</h3><p>أبرز الشخصيات والرموز</p><span>مشاهدة القائمة ←</span></div></a>
 </div>
 <section class="paper-intro" id="about"><div class="paper-copy"><h2>نبذة عن القبيلة</h2><div class="divider"></div><p>تخصص هذه الموسوعة مساحة لتوثيق تاريخ قبيلة خفاجة أعلوي، وجمع الروايات العائلية والمعلومات التاريخية التي تحفظ إرث الأجداد وتنقله إلى الأجيال القادمة.</p><a class="gold-btn" href="#khafaja">اقرأ المزيد ←</a></div><div class="paper-photo" role="img" aria-label="مشهد تراثي"></div></section>
-<div class="section-title" id="khafaja"><small>✦ ━━━ ذاكرة الأجداد ━━━ ✦</small><h2>قبيلة خفاجة أعلوي</h2><p>التاريخ · النسب · الديار · الشخصيات</p></div>
+</main>
+<section class="archive-band" id="archive"><h2>أرشيف التاريخ والوثائق</h2><p>حفظ الرواية · توثيق المصدر · صون الذاكرة للأجيال القادمة</p><a class="gold-btn" href="#sources">تصفح قسم الوثائق ←</a></section>
+<footer><strong>تأريخ القبائل</strong><p>موسوعة لحفظ التاريخ والأنساب والتراث العربي</p><p>الماضي جذورنا، والحاضر مسؤوليتنا، والمستقبل أمانة</p><p>جميع الحقوق محفوظة © 2026</p></footer>
+<section class="container" style="padding-top:22px"><div class="section-title" id="khafaja"><small>✦ ━━━ ذاكرة الأجداد ━━━ ✦</small><h2>قبيلة خفاجة أعلوي</h2><p>التاريخ · النسب · الديار · الشخصيات</p></div>
 <div class="content-grid">
 <section class="panel"><h3>01 | التعريف بالقبيلة</h3><p>يُخصص هذا القسم لتوثيق المعلومات التاريخية والنسبية المتعلقة بقبيلة خفاجة أعلوي، وتنظيم الروايات والمعلومات التي يقدمها أبناء القبيلة، مع العمل على دعمها بالمصادر والوثائق.</p><div class="data-strip"><div><b>اسم القبيلة</b><br>قبيلة خفاجة أعلوي</div><div><b>مجال التوثيق</b><br>تاريخ وأنساب وتراث</div></div></section>
 <section class="panel" id="sheikhs"><h3>02 | المشيخة والشخصيات</h3><p><b style="color:#f0d28d">شيخ القبيلة وفق المعلومات المقدمة:</b></p><p style="font-size:17px;color:#fff0cf">الشيخ حسام ستار جبار ال علي ال اشجان</p><p>يُذكر هذا الاسم وفق المعلومات المقدمة للموسوعة، دون إضافة تفاصيل أخرى غير موثقة.</p></section>
@@ -110,8 +113,7 @@ footer p{font-size:11px;margin:3px}
 <section class="panel" id="sources"><h3>05 | الوثائق والمصادر التاريخية</h3><p>مساحة مخصصة لإضافة الوثائق القديمة والمخطوطات والمشجرات والروايات التاريخية والصور التي تساعد في توثيق تاريخ القبيلة.</p><p style="color:#e6ca8b">حالة الأرشيف: قيد الإضافة والتوثيق.</p></section>
 <section class="panel" id="gallery"><h3>06 | الصور والتراث</h3><p>تُضاف هنا الصور التاريخية وصور الوثائق والمناسبات التراثية بعد توفيرها والتحقق من معلوماتها.</p></section>
 </div>
-</main>
-<section class="archive-band" id="archive"><h2>أرشيف التاريخ والوثائق</h2><p>حفظ الرواية · توثيق المصدر · صون الذاكرة للأجيال القادمة</p><a class="gold-btn" href="#sources">تصفح قسم الوثائق ←</a></section>
-<footer><strong>تأريخ القبائل</strong><p>موسوعة لحفظ التاريخ والأنساب والتراث العربي</p><p>الماضي جذورنا، والحاضر مسؤوليتنا، والمستقبل أمانة</p><p>جميع الحقوق محفوظة © 2026</p></footer>
+</section>
+
 </body>
 </html>
