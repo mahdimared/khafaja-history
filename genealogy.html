@@ -57,6 +57,29 @@ footer{background:#292d32;color:#e8dfcf;border-top:2px solid #b38a3e}
 .connector{display:none}
 @media(max-width:600px){.tree{padding:17px 5px}.tree-crown{font-size:16px;gap:7px}.tree-crown span{font-size:24px}.tree-trunk:before{width:5px}.tree-row{min-height:45px}.tree-node{width:44%;font-size:13px;padding:6px 5px;gap:5px}.tree-row.left .tree-node{margin-right:54%}.tree-row.right .tree-node{margin-left:54%}.twig{width:4%}}
 
+
+/* شجرة نسب مرئية: جذع خشبي، أغصان وأوراق تحمل الأسماء */
+.tree{overflow:hidden;background:linear-gradient(180deg,#f4f0e7,#e5e7e9);border:1px solid #b38a3e;padding:24px 10px 34px}
+.tree-crown{font-family:'Amiri',serif;color:#17191c;font-size:24px;margin-bottom:24px}
+.tree-crown span{color:#b38a3e}
+.tree-trunk{position:relative;max-width:820px;margin:0 auto;padding:8px 0}
+.tree-trunk:before{content:"";position:absolute;z-index:0;top:-8px;bottom:-15px;left:50%;width:24px;transform:translateX(-50%);border:2px solid #76502b;border-radius:45% 45% 12% 12%;background:repeating-linear-gradient(90deg,#754b27 0 4px,#a87943 4px 9px,#c3975d 9px 13px,#80552d 13px 18px);box-shadow:inset 3px 0 4px #e2bc7c66,inset -4px 0 5px #39271966,0 2px 5px #0003}
+.tree-row{z-index:1;min-height:62px;margin:2px 0}
+.tree-row:before{content:"";position:absolute;z-index:0;top:50%;left:50%;width:15%;height:13px;border-top:5px solid #93663a;border-radius:50%;transform-origin:center}
+.tree-row.left:before{transform:translate(-100%,-10%) rotate(-12deg)}
+.tree-row.right:before{transform:translate(0,-10%) rotate(12deg)}
+.tree-node{width:39%;min-height:43px;position:relative;background:linear-gradient(135deg,#f5f0dc,#dce8d3);border:2px solid #79905d;color:#17191c;border-radius:45% 8px 45% 8px;padding:7px 13px;box-shadow:0 3px 7px #0002;font-size:15px}
+.tree-row.left .tree-node{margin-right:59%;margin-left:auto}
+.tree-row.right .tree-node{margin-left:59%;margin-right:auto}
+.tree-node:before,.tree-node:after{content:"";position:absolute;width:17px;height:9px;background:#91aa76;border:1px solid #647f50;border-radius:100% 0 100% 0;top:-8px}
+.tree-node:before{right:16px;transform:rotate(-24deg)}
+.tree-node:after{left:16px;transform:rotate(24deg) scaleX(-1)}
+.tree-row .twig{display:none}
+.tree-row.left .tree-node{border-radius:8px 48% 8px 48%}
+.tree-row.right .tree-node{border-radius:48% 8px 48% 8px}
+.index{background:#b38a3e;color:#17191c;border:1px solid #886326}
+@media(max-width:600px){.tree{padding:18px 4px 25px}.tree-crown{font-size:19px;margin-bottom:18px}.tree-trunk:before{width:16px}.tree-row{min-height:54px}.tree-row:before{width:12%}.tree-node{width:42%;font-size:12px;padding:6px 6px;gap:4px}.tree-row.left .tree-node{margin-right:56%}.tree-row.right .tree-node{margin-left:56%}.tree-node:before,.tree-node:after{width:12px;height:7px}}
+
 </style>
 </head>
 <body>
