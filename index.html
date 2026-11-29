@@ -108,6 +108,18 @@ footer{background:#24282d;color:#e8dfcf;border-color:#b38a3e}
 footer p{color:#e8dfcf}
 @media(max-width:560px){.site-head{background:#f7f7f5}.hero{background-position:center}}
 
+
+/* مخطط شجرة مصغر في الصفحة الرئيسية */
+.tree-panel{background:radial-gradient(ellipse at 50% 0%,#f3ead8,#f8f7f3 70%)}
+.mini-tree{max-width:620px;margin:0 auto;padding:4px 10px 10px;text-align:center}
+.mini-crown{font-family:'Amiri',serif;color:#17191c;font-size:20px;font-weight:700;margin-bottom:12px}
+.mini-trunk{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px}
+.mini-trunk:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:5px;transform:translateX(-50%);background:linear-gradient(90deg,#805d2a,#c59c52,#8e672f);border-radius:6px}
+.mini-trunk div{position:relative;z-index:1;background:linear-gradient(135deg,#30343a,#17191c);border:1px solid #b38a3e;color:#f0d69d;border-radius:8px;padding:6px 14px;width:min(88%,340px);font-size:12px;font-weight:700;box-shadow:0 2px 6px #0002}
+.mini-trunk div:before{content:"";position:absolute;top:50%;right:-17px;width:17px;height:2px;background:#b38a3e}
+.mini-trunk div:nth-child(even):before{right:auto;left:-17px}
+@media(max-width:560px){.mini-crown{font-size:17px}.mini-trunk div{font-size:11px;padding:6px 8px}}
+
 </style>
 </head>
 <body>
@@ -133,7 +145,7 @@ footer p{color:#e8dfcf}
 <a class="latest-item" href="#lineage"><img class="thumb" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=200&q=80" alt=""><span><strong>أهمية توثيق الأنساب</strong><small>سلسلة الأجداد والرواية العائلية</small></span></a>
 <a class="latest-item" href="#sources"><img class="thumb" src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=200&q=80" alt=""><span><strong>الوثائق التاريخية</strong><small>الأرشيف والمصادر</small></span></a>
 </aside>
-<section class="tree-panel" id="lineage"><h2 class="tree-title">مخطط شجرة الأنساب</h2><div class="tree-root">قبيلة خفاجة أعلوي</div><div class="tree-branches"><div class="branch">محمد آل أشجان</div><div class="branch">فرهود محمد آل أشجان</div><div class="branch">علي فرهود محمد آل أشجان</div><div class="branch">جبار علي فرهود آل أشجان</div><div class="branch">ستار جبار علي آل أشجان</div></div><a class="tree-link" href="genealogy.html">عرض شجرة الأنساب كاملة ←</a></section>
+<section class="tree-panel" id="lineage"><h2 class="tree-title">مخطط شجرة الأنساب</h2><div class="mini-tree"><div class="mini-crown">❧　قبيلة خفاجة أعلوي　❧</div><div class="mini-trunk"><div>محمد آل أشجان</div><div>فرهود محمد آل أشجان</div><div>علي فرهود محمد آل أشجان</div><div>جبار علي فرهود آل أشجان</div><div>ستار جبار علي آل أشجان</div></div></div><a class="tree-link" href="genealogy.html">عرض شجرة الأنساب كاملة ←</a></section>
 </div>
 <section class="section-title" id="khafaja"><small>✦ ذاكرة الأجداد ✦</small><h2>قبيلة خفاجة أعلوي</h2><p>التاريخ · النسب · الديار · الشخصيات</p></section>
 <div class="content-grid">
